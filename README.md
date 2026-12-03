@@ -12,7 +12,7 @@
 
 ## 💜 Sobre mim
 
-Olá! Sou a **Lavínia Roberta**, estudante de Desenvolvimento de Sistemas no SENAI.
+Olá! Sou a **Lavínia Roberta**, estudante de Desenvolvimento de Sistemas no SENAI (2/4).
 
 Tenho interesse em tecnologia, programação e desenvolvimento de soluções digitais. Estou sempre buscando aprender coisas novas, desenvolver minhas habilidades e transformar ideias em projetos.
 
